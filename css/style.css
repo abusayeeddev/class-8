@@ -1,0 +1,137 @@
+/* all comment css star  */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+
+}
+a{
+    text-decoration: none;
+
+}
+ul li{
+    list-style-type: none;
+}
+.conternal{
+    width: 1210px;
+    margin: 0 auto;
+}
+
+/* all comment css star  */
+
+
+
+/*---------------- header part star -------------------*/
+#headpart{
+    background-color: #F9F9FC;
+    padding: 10px 0;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul{
+    display: flex;
+}
+
+.menu ul li a{
+    margin: 0 20px;
+    line-height: 70px;
+    color: #000000;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    position: relative;
+    
+}
+.menu ul li ::before{
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    background-color: #5E3BEE;
+    top: 20px;
+    left: 0;
+    content: "";
+    transition: all linear .4s;
+
+    
+}
+
+.menu ul li :hover::before{
+    width: 100%;
+}
+
+
+
+
+.menu_bottom a{
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: "Lato", sans-serif;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    background-color: #5E3BEE;
+    border-radius: 50px;
+    transition: all linear .2s;
+
+}
+.menu_bottom a:hover{
+    background-color: #F9F9FC;
+    color: #5E3BEE;
+    border: 1px #5E3BEE solid;
+}
+
+
+
+.menu_bottom a i{
+    padding-left: 10px;
+}
+
+
+/*---------------- header part end ------------------- */
+
+
+
+
+
+
+
+/*---------------- header part star -------------------*/
+
+/*---------------- header part end ------------------- */
+
+
+
+
+
+
+
+/*---------------- header part star -------------------*/
+
+/*---------------- header part end ------------------- */
+
+
+
+
+
+
+
+/*---------------- header part star -------------------*/
+
+/*---------------- header part end ------------------- */
+
+
+
+
+
+
+
+/*---------------- header part star -------------------*/
+
+/*---------------- header part end ------------------- */
+
+
